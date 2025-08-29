@@ -1,0 +1,68 @@
+import pyttsx3
+import webbrowser
+import pyaudio
+engine = pyttsx3.init()
+
+engine.say("hello! i am jarvis and welcome in this programing AI")
+engine.runAndWait()
+
+engine.say("@ what is your name?")
+engine.runAndWait()
+
+answer = input(" {text!r} ")
+if answer == (f"user"):
+    engine.say("nicen name user")
+    engine.runAndWait()
+
+else:
+    engine.say("ok")
+    engine.runAndWait()
+
+engine.say("@ can you talk with me?")
+engine.runAndWait()
+
+answer = input(" {text!r} ")
+if answer == ("ok"):
+    engine.say("nice")
+    engine.runAndWait()
+
+else:
+    engine.say("realy ok but i want to talk with you")
+    engine.runAndWait()
+
+engine.say("@ how are you?")
+engine.runAndWait()
+
+answer = input(" {text!r} ")
+if answer == ("i am fine"):
+    engine.say("ok !nice")
+    engine.runAndWait()
+
+else:
+    engine.say("ok")
+    engine.runAndWait()
+
+engine.say("@ did you know india is a good country")
+engine.runAndWait()
+
+answer = input(" {text!r} ")
+if answer == ("yes"):
+    engine.say("very good")
+    engine.runAndWait()
+
+else:
+    engine.say("ok")
+    engine.runAndWait()
+   
+engine.say("@ where are you from?")
+engine.runAndWait()
+
+answer = input(" {text!r} ")
+if answer == ("yes"):
+    engine.say("ohk!")
+    engine.runAndWait()
+
+else:
+    engine.say("ok")
+    engine.runAndWait()
+   
